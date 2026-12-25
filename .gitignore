@@ -1,0 +1,17 @@
+# Java / Gradle / Maven
+build/
+out/
+target/
+.gradle/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# DB local files
+*.mv.db
+*.trace.db
+
+# OS
+.DS_Store
